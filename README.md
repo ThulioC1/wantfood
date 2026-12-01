@@ -72,7 +72,9 @@ O WhatsApp usado é o link oficial `wa.me` com mensagem pré-preenchida. O pedid
 
 ## Próximas etapas para produção
 
-- Configurar domínio, publicar o frontend e aplicar as credenciais de produção.
+- Publique o repositório na Vercel usando `npm run build` como comando de build e `dist` como diretório de saída. O arquivo `vercel.json` encaminha rotas da aplicação, como `/cardapio/minha-loja`, para o frontend.
+- Cadastre `VITE_SUPABASE_URL` e `VITE_SUPABASE_ANON_KEY` nas variáveis de ambiente do projeto na Vercel e faça um novo deploy. Sem essas variáveis, o frontend abre, mas os cardápios de lojas reais não carregam.
+- Confirme que a loja existe no Supabase, está ativa e que o slug cadastrado corresponde ao endereço `/cardapio/<slug>`.
 - Adicionar fluxo seguro de convite de administradores no painel master (Edge Function/servidor com chave secreta protegida).
 - Incluir horários de funcionamento.
 - Validar termos, privacidade/LGPD, disponibilidade e detalhes comerciais de cada loja.
